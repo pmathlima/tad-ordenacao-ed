@@ -6,7 +6,6 @@
  * Docente: Denis Lima do Rosário
  * 
  * Autor 1: Ponciano Matheus Rodrigues de Lima
- * Autor 2: [Nome do seu parceiro de dupla]
  * Data: 11/12/2026
  */
 
